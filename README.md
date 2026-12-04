@@ -2,9 +2,9 @@
 <h1>WELCOME</h1>
 <div align="center" style="display: flex; justify-content: space-between; align-items: center; margin:  20px 0;" > 
 <!-- 统计 -->
-<img height="137px" src="https://github-readme-stats.vercel.app/api?username=ater-lzp&show_icons=true&theme=dark&hide_title=true" /> 
+<!-- <img height="137px" src="https://github-readme-stats.vercel.app/api?username=ater-lzp&show_icons=true&theme=dark&hide_title=true" />  -->
 <!-- 语言统计 -->
-<img   height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ater-lzp&layout=compact&theme=dark&hide_title=true" />
+<!-- <img   height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ater-lzp&layout=compact&theme=dark&hide_title=true" /> -->
 </div>
 <!-- 徽章 -->
 <div align="center">
