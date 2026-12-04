@@ -1,5 +1,5 @@
 <div id="title" style="width: 100%" >
-<h1>你star了吗？你就看</h1>
+<h1>WELCOME</h1>
 <div align="center" style="display: flex; justify-content: space-between; align-items: center; margin:  20px 0;" > 
 <!-- 统计 -->
 <img height="137px" src="https://github-readme-stats.vercel.app/api?username=ater-lzp&show_icons=true&theme=dark&hide_title=true" /> 
@@ -22,9 +22,3 @@
 ![](https://img.shields.io/badge/爱好-游戏-blue) -->
 
 </div>
-
-![头像](images/295a47c101de6953f5d10d0d6cc1d9b5398499399.png)
-![头像](images/cad246a6fd4ea0880b060a4a439495f2.jpg)
-![头像](images/d225b1f3a6f8df8114d5ce1a36f55047286431045.jpg)
-![头像](images/ecb164bdd088f40a9d12581a5f95d405.jpg)
-![头像](images/286d770ca0ca80467577f9d06878d9ba286431045.jpg)
